@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ABC College Admission</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            background-color: white;
+            margin: 20px;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin: 30px 30px 10px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 18px;
+        }
+
+        table {
+            width: 70%;
+            margin: auto;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+
+        caption {
+            font-size: 12px;
+        }
+
+        th, td {
+            border: 1px solid gray;
+            padding: 4px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e6e6f2;
+            text-align: center;
+        }
+
+        form {
+            width: 68%;
+            margin: 12px auto;
+            padding: 8px;
+            border: 1px solid gray;
+            font-size: 13px;
+        }
+
+        input, select, textarea {
+            margin-top: 3px;
+            margin-bottom: 10px;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            width: 150px;
+        }
+
+        textarea {
+            width: 90%;
+            height: 38px;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 5px;
+            margin: 8px 30px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College Admission 2026</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Courses and Fees</h2>
+
+            <table>
+                <caption>Available Courses</caption>
+
+                <tr>
+                    <th>Course</th>
+                    <th>Seats</th>
+                    <th>Fees</th>
+                </tr>
+
+                <tr>
+                    <td>B.Tech CSE</td>
+                    <td>120</td>
+                    <td>₹90,000</td>
+                </tr>
+
+                <tr>
+                    <td>BCA</td>
+                    <td>60</td>
+                    <td>₹45,000</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <form>
+                <fieldset>
+                    <legend>Application Form</legend>
+
+                    <label>Name:</label><br>
+                    <input type="text" required>
+                    <br>
+
+                    <label>Email:</label><br>
+                    <input type="email" required>
+                    <br>
+
+                    <label>Course:</label><br>
+
+                    <select required>
+                        <option>B.Tech CSE</option>
+                        <option>BCA</option>
+                    </select>
+                    <br>
+
+                    <label>Statement:</label><br>
+
+                    <textarea required></textarea>
+                    <br>
+
+                    <input type="submit" value="Apply">
+
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 ABC College
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student spotlight</title>
+</head>
+<body>
+    <h1>Student Spot light</h1>
+    <span>
+     <figure>
+          <img src="photo.jpeg.jpeg" alt="Profile"width="200"height="200">
+     </figure>
+     <figure>
+           <img src="photofamily.jpeg"alt="Family Member"width="200"height="200">
+     </figure>
+     <figure>
+        <img src="sportsperson.jpg"alt="Sports Person"width="200"height="200">
+     </figure>
+    </span>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/NllNbtMgVhY?si=iVTULRnG2EEiFO9i"</iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3z8hYf59T80?si=rHze1FkES_tsLa_X"</iframe>
+</body>
+</html>

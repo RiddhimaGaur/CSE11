@@ -1,0 +1,61 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background-color: white;
+    width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.header {
+    background-color: rgb(6, 6, 41);
+    color: white;
+    text-align: center;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.details {
+    color: rgb(6, 6, 41);
+    font-size: 18px;
+    margin-top: 30px;
+}
+
+
+
+.about {
+    background-color: lightblue;
+    color: rgb(6, 6, 41);
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.about h2 {
+    font-size: 25px;
+}
+
+.about p {
+    font-size: 17px;
+}
+
+   .photo {
+    display: block;
+    margin: auto;
+    object-fit: cover;
+    border-radius: 30%;
+}
+    
+    
+
+.photo1{
+    margin:auto;
+}
+.text{
+    font-size: 17px;
+        text-align: center;
+}

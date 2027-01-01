@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h2>Hotel Room Booking Form</h2>
+
+        <form>
+            Full Name:
+            <input type="text" placeholder="Enter full name" required><br><br>
+
+            Email:
+            <input type="email" placeholder="Enter your email" required><br><br>
+
+            Phone:
+            <input type="tel" placeholder="Enter your mobile no." required><br><br>
+
+            Check in Date:
+            <input type="date"><br><br>
+
+            Check out Date:
+            <input type="date"><br><br>
+
+            Room type:
+            <select>
+                <option>Single Room</option>
+                <option>Double Bed Room</option>
+                <option>Deluxe Room</option>
+            </select><br><br>
+
+            Number of Guest:
+            <input type="number" min="2"><br><br>
+
+            Special Request:
+            <textarea cols="10"></textarea><br><br>
+
+            <input type="button" value="Booking Now">
+            <input type="button" value="Clear form">
+        </form>
+    </center>
+</body>
+</html>

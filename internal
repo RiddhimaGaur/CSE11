@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+P{
+    color: pink;
+    background-color: cyan;
+    text-align: center;
+}
+h3{
+    color: greenyellow;
+    background-color: purple;
+    text-align: center;
+}
+h6{
+    color: white;
+    background-color: black;
+    text-align: center;
+}
+    </style>
+</head>
+<body>
+    <p>Welcome To HTML</p>
+    <h3>Welcome To CSS</h3>
+    <h6>Welcome To ABES</h6>
+</body>
+</html>

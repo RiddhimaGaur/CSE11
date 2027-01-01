@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student ID Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <div class="photo1">
+            <img class="photo" src="photo.jpeg.jpeg" alt="Student Photo" width="150" height="150">
+        </div>
+
+        <div class="header">
+            <h1>Riddhima Gaur</h1>
+        </div>
+
+        <div class="details">
+            <p><b>Roll No. :</b> 2026B01010573</p>
+            <p><b>Branch :</b> CSE</p>
+            <p><b></b>Email :</b> <a href="mailto:itsriddhimagaur@gmail.com">itsriddhimagaur@gmail.com</a></p>
+        </div>
+
+        
+    <hr>
+        <div class="about">
+            <h2>About Me</h2>
+             </div>
+            <p class="text">Passionate about coding and learning new technologies.</p>
+       
+
+    </div>
+
+</body>
+</html>
